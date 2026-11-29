@@ -6,12 +6,15 @@ import { Reveal } from "@/components/Reveal";
 
 export function Projects() {
   return (
-    <section id="work" className="mx-auto max-w-6xl px-6 py-24 sm:px-10">
-      <Reveal className="mb-10 grid gap-10 sm:grid-cols-[140px_1fr]">
-        <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-muted">
-          03 — Work
-        </h2>
-        <p className="font-display text-2xl text-foreground sm:text-3xl">
+    <section id="work" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-24 sm:px-10">
+      <Reveal className="relative mb-10">
+        <span className="pointer-events-none absolute -top-10 left-0 select-none font-display text-[7rem] font-bold leading-none text-line/70 sm:text-[9rem]">
+          03
+        </span>
+        <p className="relative font-mono text-xs uppercase tracking-[0.2em] text-muted">
+          Work
+        </p>
+        <p className="relative mt-3 max-w-2xl font-display text-2xl text-foreground sm:text-3xl">
           Platforms I&apos;ve shipped and kept running in production.
         </p>
       </Reveal>

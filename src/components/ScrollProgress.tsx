@@ -16,8 +16,8 @@ export function ScrollProgress() {
 
   return (
     <motion.div
-      style={{ scaleX }}
-      className="fixed top-0 left-0 right-0 h-[2px] origin-left bg-accent z-[60]"
+      style={{ scaleX, boxShadow: "0 0 10px 1px var(--accent)" }}
+      className="fixed top-0 left-0 right-0 h-[3.5px] origin-left bg-accent z-[60]"
     />
   );
 }
