@@ -76,7 +76,7 @@ function ProjectRow({
         <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">
           {project.description}
         </p>
-        <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.1em] text-muted/80">
+        <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
           {project.stack.join(" · ")}
         </p>
       </div>
