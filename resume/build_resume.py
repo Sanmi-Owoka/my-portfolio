@@ -18,10 +18,10 @@ OUT = "/Users/ayoolaowoka/Documents/Projects/PORTFOLIO/public/resume.pdf"
 doc = SimpleDocTemplate(
     OUT,
     pagesize=letter,
-    leftMargin=0.68 * inch,
-    rightMargin=0.68 * inch,
-    topMargin=0.28 * inch,
-    bottomMargin=0.28 * inch,
+    leftMargin=0.65 * inch,
+    rightMargin=0.65 * inch,
+    topMargin=0.24 * inch,
+    bottomMargin=0.24 * inch,
     title="Oluwasanmi Owoka - Resume",
     author="Oluwasanmi Owoka",
 )
@@ -300,24 +300,26 @@ def project(name, desc, tech, link, link_label="Link", note=None):
         block.append(Paragraph(f'{link_label}: <link href="{link}">{link}</link>', styles["link"]))
     elif note:
         block.append(Paragraph(note, styles["tech"]))
-    block.append(Spacer(1, 3.8))
+    block.append(Spacer(1, 3.2))
     story.append(KeepTogether(block))
 
 project(
-    "Dinma API",
-    "The Health Services Booking System is a Django-based web application designed to connect "
-    "healthcare providers with patients. Patients can sign up, search for providers, and book "
-    "appointments, while providers manage their schedules and patient interactions.",
-    "Node.js, Express.js, Django, Django REST Framework, Python.",
-    "https://dinma-web.netlify.app/",
+    "Core Banking Platform (SeaBaas)",
+    "Customer lifecycle and account-control systems for Peerless's multi-tenant core banking "
+    "platform, deployed across several banks and fintechs: onboarding (individual, SME, "
+    "corporate, joint), KYC/BVN checks, mandates, liens, restrictions, stop-cheque, withdrawal "
+    "thresholds, obligor limits, and bulk customer/account migration pipelines.",
+    "Node.js, Express.js, PostgreSQL, Sequelize, Redis, Kafka, AWS S3, Docker.",
+    "https://bepeerless.co/product/seabaas",
 )
 
 project(
-    "Hitchpay",
-    "Backend development for a fintech application handling core financial operations, built "
-    "for reliability and data accuracy under real transaction volume.",
-    "Express.js, Python, Django, Django REST Framework.",
-    "https://www.hitchpay.ng/",
+    "Customer 360 Service (Mizan)",
+    "Greenfield service built from scratch giving operations and support teams a unified view "
+    "of a customer's accounts, mandates, and restrictions, plus channel lookup APIs by BVN, "
+    "NIN, phone number, and account number.",
+    "NestJS, TypeScript, TypeORM, PostgreSQL, Redis, Swagger, Docker.",
+    "https://bepeerless.co/product/mizan",
 )
 
 project(
