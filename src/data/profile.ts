@@ -135,22 +135,26 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "core-banking-customer-accounts",
-    name: "Core Banking — Customer & Account Management",
+    slug: "seabaas",
+    name: "Core Banking Platform (SeaBaas)",
     category: "Core Banking / Fintech",
     description:
-      "Customer lifecycle and account-control systems for a multi-tenant core banking platform deployed across several banks and fintechs — onboarding (individual, SME, corporate, joint), KYC/BVN checks, mandates, liens, restrictions, stop-cheque, withdrawal thresholds, obligor limits, and bulk customer/account migration pipelines.",
+      "Customer lifecycle and account-control systems for Peerless's multi-tenant core banking platform, deployed across several banks and fintechs — onboarding (individual, SME, corporate, joint), KYC/BVN checks, mandates, liens, restrictions, stop-cheque, withdrawal thresholds, obligor limits, and bulk customer/account migration pipelines.",
     stack: ["Node.js", "Express.js", "PostgreSQL", "Sequelize", "Redis", "Kafka", "AWS S3", "Docker"],
-    status: "Internal",
+    link: "https://bepeerless.co/product/seabaas",
+    linkLabel: "View Live",
+    status: "Live",
   },
   {
-    slug: "customer-360",
-    name: "Customer 360 Service",
+    slug: "mizan",
+    name: "Customer 360 Service (Mizan)",
     category: "Core Banking / Internal Tooling",
     description:
       "Greenfield service built from scratch giving operations and support teams a unified view of a customer's accounts, mandates, and restrictions, plus channel lookup APIs by BVN, NIN, phone number, and account number.",
     stack: ["NestJS", "TypeScript", "TypeORM", "PostgreSQL", "Redis", "Swagger", "Docker"],
-    status: "Internal",
+    link: "https://bepeerless.co/product/mizan",
+    linkLabel: "View Live",
+    status: "Live",
   },
   {
     slug: "notification-service",
