@@ -14,7 +14,7 @@ export const profile = {
   available: true,
   currentRole: { company: "Peerless", title: "Backend Engineer" },
   previousRole: { company: "Herconomy", title: "Backend Engineer" },
-};
+}; 
 
 export const skills = {
   "Languages & Frameworks": [
